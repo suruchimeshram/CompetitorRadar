@@ -6,3 +6,4 @@ venv/
 .DS_Store
 radar_*.json
 !sample_output/*.json
+generated_briefs/
