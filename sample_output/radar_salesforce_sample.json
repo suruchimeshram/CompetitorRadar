@@ -1,0 +1,36 @@
+{
+  "competitor": "Salesforce",
+  "market_segment": "CRM",
+  "generated_at": "2026-08-14T12:00:00+00:00",
+  "positioning": "Salesforce positions itself as the market-leading, all-in-one CRM platform for enterprises, built around its Customer 360 vision that unifies sales, service, marketing, and commerce data on one platform, with heavy emphasis on AI (Agentforce/Einstein) and a vast partner/app ecosystem (AppExchange).",
+  "features": [
+    "Sales Cloud (pipeline, forecasting, opportunity management)",
+    "Service Cloud (case management, omnichannel support)",
+    "Marketing Cloud (campaign automation, journeys)",
+    "Einstein/Agentforce AI features (predictive scoring, generative assistance, autonomous agents)",
+    "AppExchange marketplace with thousands of third-party integrations",
+    "Highly customizable via low-code (Flow) and pro-code (Apex) tooling"
+  ],
+  "target_market": "Mid-market to large enterprises across nearly every industry, with dedicated editions for specific verticals (Financial Services Cloud, Health Cloud, etc.); less suited to very small teams due to cost and complexity.",
+  "pricing": "Tiered per-user/per-month pricing (e.g. Starter, Professional, Enterprise, Unlimited editions), typically ranging from roughly $25/user/month at the entry tier to $300+/user/month at the top tier, with add-ons (AI, extra automation, industry clouds) priced separately.",
+  "strengths": [
+    "Unmatched breadth of features and ecosystem depth",
+    "Strong brand trust and enterprise procurement relationships",
+    "Extensive customization and integration capability"
+  ],
+  "weaknesses": [
+    "High total cost of ownership, especially with add-ons and implementation partners",
+    "Steep learning curve and long implementation timelines",
+    "Can be overkill for small teams needing a simple, fast CRM"
+  ],
+  "market_gaps": [
+    "Underserves small businesses and lean teams that want a CRM usable out-of-the-box within days, not months",
+    "Complexity creates an opening for products with a much simpler core workflow and transparent flat pricing",
+    "Admin overhead creates demand for a CRM that requires little to no dedicated administrator"
+  ],
+  "recommendations": [
+    "Target the segment of small-to-mid teams priced out or overwhelmed by Salesforce with a radically simpler onboarding flow",
+    "Offer transparent, predictable flat-rate pricing instead of per-user tiered add-ons",
+    "Ship strong default automations so teams don't need a dedicated Salesforce admin to get value in week one"
+  ]
+}
