@@ -37,7 +37,10 @@ def call_claude(client, system, user_prompt, max_tokens=1500):
             system=system,
             messages=[{"role": "user", "content": user_prompt}],
         )
-        return response.content[0].text
+        for block in response.content:
+            if block.type == "text":
+                return block.text
+        raise RuntimeError("No text block found in Claude response")
     except anthropic.APIConnectionError as e:
         print(f"Error: could not connect to the Anthropic API ({e})", file=sys.stderr)
         sys.exit(1)
